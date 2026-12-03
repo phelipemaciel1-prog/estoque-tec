@@ -24,7 +24,7 @@ jobs:
 
       - name: Instalar dependências Frontend e gerar build
         run: |
-          npm install --no-audit --no-fund
+          npm install --legacy-peer-deps --no-audit --no-fund
           npm run build
 
       - name: Configurar Python 3.11 (64-bit)
