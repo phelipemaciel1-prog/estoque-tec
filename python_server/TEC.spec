@@ -4,7 +4,7 @@ from pathlib import Path
 project_root = Path(".").resolve()
 
 a = Analysis(
-    ["python_server/main.py"],
+    ["main.py"],
     pathex=[str(project_root / "python_server")],
     binaries=[],
     datas=[
@@ -20,8 +20,10 @@ a = Analysis(
         "uvicorn.protocols.http.auto",
         "uvicorn.protocols.websockets",
         "uvicorn.protocols.websockets.auto",
+        "uvicorn.protocols.websockets.websockets_impl",
         "uvicorn.lifespan",
         "uvicorn.lifespan.on",
+        "websockets",
         "openpyxl",
         "qrcode",
         "PIL",
